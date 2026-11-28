@@ -205,8 +205,10 @@ function paneKey(env: ShellEnv, input: string, key: Key): void {
   } else if (tagSidebarFocused) {
     tagSidebarKey(env, input, delta);
   } else if (env.view.mode === "stories") {
-    // The Factory view takes its own keys.
     listKey(env, input, key, delta, shift);
+  } else if (input === "n") {
+    // The Factory view takes its other keys.
+    newStory(env);
   }
 }
 

@@ -330,11 +330,13 @@ quits.
   entries, for example `· abandoned (3 held)`.
 - **The filter.** The Stage sidebar stays. When you select a Stage, only the Threads with that
   `stage` show. "All Stages" shows all Threads.
-- **The keys.** `↑/↓` and `j/k` move the selection. The Story keys (`n`, `d`, `shift+↑/↓` and
-  `ctrl+shift+↑/↓`) do nothing in the Factory view. The sidebar keys do not change.
+- **The keys.** `↑/↓` and `j/k` move the selection. The Story keys (`d`, `shift+↑/↓` and
+  `ctrl+shift+↑/↓`) do nothing in the Factory view. `n` opens the new Story form, as in the
+  `stories` mode. The sidebar keys do not change.
 - **The Story sidebar.** The Story sidebar stays open when the view mode changes. It keeps its
-  draft. `tab` gives it the focus in the two modes. **+ New Story** opens it also in the `threads`
-  mode, but the `n` key does not.
+  draft. `tab` gives it the focus in the two modes. `n` and **+ New Story** open it also in the
+  `threads` mode. The header shows the `n` key cap in the two modes, so the header does not move
+  when the mode changes.
 - **Live data.** The view reads the Threads with `useAsync`. `useThreadChanges` reads them again
   when the factory writes a Thread file.
 

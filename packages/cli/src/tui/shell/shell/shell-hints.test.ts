@@ -46,4 +46,10 @@ describe("shellHints", () => {
     expect(hints).toContainEqual({ key: "n", description: "new Stage" });
     expect(hints).not.toContainEqual({ key: "n", description: "new tag" });
   });
+
+  it("shows the n key of a new Story in the Factory view", () => {
+    const hints = shellHints(view({ mode: "threads", tagSidebarFocused: false }), true, []);
+
+    expect(hints).toContainEqual({ key: "n", description: "new Story" });
+  });
 });

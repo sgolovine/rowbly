@@ -42,7 +42,7 @@ function useHeaderProps(
   const name = board?.project.projectName ?? (loading ? "Loading…" : "No Project");
   const open = board !== undefined;
   const threads = mode === "threads";
-  const showKey = !sidebarFocused && !tagSidebarFocused && !storyFocused && mode === "stories";
+  const showKey = !sidebarFocused && !tagSidebarFocused && !storyFocused;
 
   return useMemo(
     () => headerProps(handlers, { name, open, factory, threads, showKey, clickable: idle }),

@@ -125,6 +125,7 @@ function listHints(view: ShellView, sidebarShown: boolean): KeyHint[] {
 function factoryViewHints(view: ShellView, sidebarShown: boolean, threadHints: readonly KeyHint[]): KeyHint[] {
   return [
     ...threadHints,
+    { key: "n", description: "new Story" },
     { key: "t", description: "Stories" },
     ...focusHints(view),
     { key: "ctrl+p", description: "find" },
